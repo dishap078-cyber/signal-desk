@@ -1,0 +1,6 @@
+{
+  "name": "SignalDesk",
+  "description": "Subscriber chart analysis workspace that reads uploaded PNG, JPEG, and JPG chart screenshots to deliver decisive Buy or Sell signals with Target Price, Stop Loss, and instant export tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
